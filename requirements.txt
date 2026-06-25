@@ -1,0 +1,6 @@
+yfinance
+pytrends
+pandas
+matplotlib
+seaborn
+scipy
